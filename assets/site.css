@@ -25,11 +25,11 @@
 }
 
 :root {
-  --fond: #f7f4ed;
+  --fond: #fdfcf9;
   --texte: #1a1a1a;
   --gris: #5c5a55;
   --filet: #ddd8cc;
-  --encart: rgb(255 255 255 / 0.72);
+  --encart: rgb(255 255 255 / 0.85);
   --rouge: #8e1b1e; /* rouge foncé : rubriques, repères */
   --bleu: #1d3f7a; /* bleu : liens, menu, chiffres, article en cours */
   --bleu-clair: #e6ecf6;
@@ -56,11 +56,11 @@ body::before {
   position: fixed;
   inset: 0;
   z-index: -1;
-  background: var(--fond) url("papier-paysage.jpg") center / cover no-repeat;
+  background: var(--fond) url("papier-clair-paysage.jpg") center / cover no-repeat;
   pointer-events: none;
 }
 @media (orientation: portrait) {
-  body::before { background-image: url("papier-portrait.jpg"); }
+  body::before { background-image: url("papier-clair-portrait.jpg"); }
 }
 img, video { max-width: 100%; height: auto; }
 a { color: var(--bleu); text-decoration-thickness: 1px; text-underline-offset: 0.16em; }
