@@ -300,7 +300,7 @@ main.accueil {
   margin-top: 24px;
 }
 .carte { color: var(--texte); text-decoration: none; display: grid; align-content: start; gap: 6px; }
-.carte img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 30%; display: block; }
+.carte img { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; display: block; background: var(--encart); }
 .carte h2 { font-size: 1.22rem; line-height: 1.2; margin: 2px 0 0; }
 .carte p { font-size: 0.98rem; line-height: 1.45; color: var(--gris); margin: 0; }
 .une:hover h2, .carte:hover h2 { color: var(--accent); }
