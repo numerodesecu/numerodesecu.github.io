@@ -395,3 +395,8 @@ main.accueil {
 }
 
 .carte .rubrique, .une .rubrique { color: var(--rouge); }
+
+/* Pages simples (mentions légales) : une seule colonne centrée */
+main.article.simple { grid-template-columns: minmax(0, 680px); justify-content: center; margin: 0 auto; }
+main.article.simple h2::before { display: none; }
+footer.site a { color: var(--gris); }
