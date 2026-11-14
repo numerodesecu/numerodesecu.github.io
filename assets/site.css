@@ -400,3 +400,19 @@ main.accueil {
 main.article.simple { grid-template-columns: minmax(0, 680px); justify-content: center; margin: 0 auto; }
 main.article.simple h2::before { display: none; }
 footer.site a { color: var(--gris); }
+
+/* Réseaux de la chaîne : icônes dans le bandeau, ligne « Suivre » dans le pied de page */
+header.site nav .reseaux {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  padding-left: 22px;
+  border-left: 1px solid var(--filet);
+}
+.reseaux a { display: inline-flex; width: 17px; height: 17px; color: var(--bleu); }
+.reseaux a:hover { color: var(--rouge); }
+.reseaux svg { width: 100%; height: 100%; fill: currentColor; }
+.reseaux svg.trait { fill: none; stroke: currentColor; stroke-width: 2.2; }
+.reseaux svg .plein { fill: currentColor; stroke: none; }
+footer.site .suivre { margin: 0 0 8px; font-size: 0.82rem; font-weight: 600; color: var(--texte); }
+footer.site .suivre a { color: var(--bleu); }
